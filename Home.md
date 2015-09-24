@@ -1,5 +1,5 @@
 Welcome to the mr-fitty wiki!
 
 ### Development ###
-[[Setup]]
-
+1.  [[Setup]]
+2.  [[running setup.py develop]]
