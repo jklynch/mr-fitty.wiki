@@ -8,6 +8,8 @@ Development Environment Setup
 
     `venv34/bin/activate`
 
-2.  Now setuptools must be installed in the venv34.
+    Note: I had to `apt-get install python3.4-venv` in Linux Mint 17.2.
+
+2.  Now setuptools must be installed in venv34.
 
     `wget https://bootstrap.pypa.io/ez_setup.py -O - | python`
