@@ -4,6 +4,10 @@ Development Environment Setup
 
     `python3 -m venv venv34`
 
+    or
+
+    `pyenv-3.4 venv34`
+
     Activate the new virtual environment:
 
     `venv34/bin/activate`
