@@ -10,7 +10,7 @@ Development Environment Setup
 
     Activate the new virtual environment:
 
-    `venv34/bin/activate`
+    `source venv34/bin/activate`
 
     Note: I had to `apt-get install python3.4-venv` in Linux Mint 17.2.
 
