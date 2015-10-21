@@ -17,3 +17,7 @@ Development Environment Setup
 2.  Now setuptools must be installed in venv34.
 
     `wget https://bootstrap.pypa.io/ez_setup.py -O - | python`
+
+3.  Install required packages.
+
+    `pip install -r requirements-dev.txt -r requirements.txt`
